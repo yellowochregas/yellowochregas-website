@@ -25,6 +25,8 @@ const corsOptions = {
       origin === "http://localhost:3001" ||
       origin === "https://www.yellowochregas.co.uk" ||
       origin === "https://yellowochregas.co.uk" ||
+      origin === "https://www.yelloworchregas.co.uk" ||   // ← misspelled live domain
+      origin === "https://yelloworchregas.co.uk" ||        // ← misspelled live domain
       origin === "https://yellowochregas-website.vercel.app" ||
       origin === "https://yellowochregas-website-3gv58udgj-yellowochregas-2591s-projects.vercel.app";
 
